@@ -1,6 +1,13 @@
 {
   "version": "1.0.0",
   "download_url": "https://the-fourth-note.itch.io/formula-glass",
-  "message": {"en": "", "fa": "test"},
+  "message": {
+    "en": "test",
+    "fa": "",
+    "de": "",
+    "it": "",
+    "es": "",
+    "fr": ""
+  },
   "links": {}
 }
